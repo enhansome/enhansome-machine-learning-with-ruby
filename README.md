@@ -1,8 +1,8 @@
 <img title="Awesome Machine Learning with Ruby" alt="Awesome Machine Learning with Ruby" src="header.png" align="center">
 
-[![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome#readme) ⭐ 545,695 | 🐛 102 | 📅 2026-09-02 [![Support Me](https://img.shields.io/badge/%F0%9F%92%97-Support%20Me-blue.svg?style=flat-square)](https://www.patreon.com/arbox)
+[![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome#readme) ⭐ 546,438 | 🐛 102 | 📅 2026-09-02 [![Support Me](https://img.shields.io/badge/%F0%9F%92%97-Support%20Me-blue.svg?style=flat-square)](https://www.patreon.com/arbox)
 
-\[[RubyNLP](https://github.com/arbox/nlp-with-ruby) ⭐ 1,076 | 🐛 7 | 🌐 Ruby | 📅 2023-06-27 |
+\[[RubyNLP](https://github.com/arbox/nlp-with-ruby) ⭐ 1,075 | 🐛 7 | 🌐 Ruby | 📅 2023-06-27 |
 [RubyDataScience](https://github.com/arbox/data-science-with-ruby) ⭐ 723 | 🐛 1 | 🌐 Ruby | 📅 2023-07-19 |
 [RubyInterop](https://github.com/arbox/ruby-interoperability) ⭐ 42 | 🐛 1 | 🌐 Ruby | 📅 2020-11-16]
 
@@ -89,9 +89,9 @@ programming languages with appropriate bindings for Ruby.
 
 ### Frameworks
 
-* [aws-sdk-machinelearning](https://github.com/aws/aws-sdk-ruby) ⭐ 3,652 | 🐛 25 | 🌐 Ruby | 📅 2026-12-01 -
+* [aws-sdk-machinelearning](https://github.com/aws/aws-sdk-ruby) ⭐ 3,651 | 🐛 25 | 🌐 Ruby | 📅 2026-12-02 -
   Machine Learning API of the Amazon Web Services.
-* [ruby-openai](https://github.com/alexrudall/ruby-openai) ⭐ 3,216 | 🐛 56 | 🌐 Ruby | 📅 2026-05-01 - OpenAI API wrapper
+* [ruby-openai](https://github.com/alexrudall/ruby-openai) ⭐ 3,215 | 🐛 57 | 🌐 Ruby | 📅 2026-05-01 - OpenAI API wrapper
 * [shogun](https://github.com/shogun-toolbox/shogun) ⭐ 3,083 | 🐛 425 | 🌐 C++ | 📅 2023-12-19 - Polyfunctional and mature
   machine learning toolbox with [Ruby bindings](https://github.com/shogun-toolbox/shogun/tree/develop/src/interfaces/ruby) ⭐ 3,083 | 🐛 425 | 🌐 C++ | 📅 2023-12-19.
 * [LangChain.rb](https://github.com/andreibondarev/langchainrb) ⭐ 2,006 | 🐛 87 | 🌐 Ruby | 📅 2026-11-30 -
@@ -102,7 +102,7 @@ programming languages with appropriate bindings for Ruby.
   interfaces similar to [Scikit-Learn][scikit] in Python.
 * [ai4r](https://github.com/SergioFierens/ai4r) ⭐ 722 | 🐛 0 | 🌐 Ruby | 📅 2025-07-18 -
   Artificial Intelligence for Ruby.
-* [eps](https://github.com/ankane/eps) ⭐ 693 | 🐛 0 | 🌐 Ruby | 📅 2026-10-17 - Bayesian Classification and Linear Regression with exports
+* [eps](https://github.com/ankane/eps) ⭐ 691 | 🐛 0 | 🌐 Ruby | 📅 2026-10-17 - Bayesian Classification and Linear Regression with exports
   using [PMML](http://dmg.org/pmml/v4-3/GeneralStructure.html) and an alternative backend using [GSL][gsl].
 * [classifier-reborn](https://github.com/jekyll/classifier-reborn) ⭐ 559 | 🐛 28 | 🌐 Ruby | 📅 2024-05-27 -
   General classifier module to allow Bayesian and other types of classifications. <sup>\[[dep: GLS](#gls)]</sup>
@@ -114,7 +114,7 @@ programming languages with appropriate bindings for Ruby.
   [OpenAI Gym](https://github.com/openai/gym) ⚠️ Archived using [PyCall](https://github.com/mrkn/pycall.rb) ⭐ 1,121 | 🐛 50 | 🌐 Ruby | 📅 2026-12-01.
 * [scoruby](https://github.com/asafschers/scoruby) ⭐ 70 | 🐛 4 | 🌐 Ruby | 📅 2022-10-19 -
   Ruby scoring API for [PMML](http://dmg.org/pmml/v4-3/GeneralStructure.html) (Predictive Model Markup Language).
-* [weka](https://github.com/paulgoetze/weka-jruby) ⭐ 65 | 🐛 0 | 🌐 Ruby | 📅 2026-06-24 -
+* [weka](https://github.com/paulgoetze/weka-jruby) ⭐ 64 | 🐛 0 | 🌐 Ruby | 📅 2026-06-24 -
   JRuby bindings for Weka, different ML algorithms implemented through Weka.
 * [Instruct](https://github.com/instruct-rb/instruct) ⭐ 49 | 🐛 1 | 🌐 Ruby | 📅 2025-02-07 - Inspired by Guidance; weave code, prompts and completions together to instruct LLMs to do what you want.
 * [machine\_learning\_workbench](https://github.com/giuse/machine_learning_workbench) ⭐ 20 | 🐛 1 | 🌐 Ruby | 📅 2021-11-02 -
@@ -148,9 +148,9 @@ programming languages with appropriate bindings for Ruby.
 
 ### Deep learning
 
-* [torch-rb](https://github.com/ankane/torch-rb) ⭐ 842 | 🐛 10 | 🌐 Ruby | 📅 2026-11-14 - Ruby bindings for [LibTorch](https://github.com/pytorch/pytorch) ⭐ 105,836 | 🐛 18,776 | 🌐 Python | 📅 2026-12-01
+* [torch-rb](https://github.com/ankane/torch-rb) ⭐ 842 | 🐛 10 | 🌐 Ruby | 📅 2026-11-14 - Ruby bindings for [LibTorch](https://github.com/pytorch/pytorch) ⭐ 105,910 | 🐛 18,879 | 🌐 Python | 📅 2026-12-02
   using [rice](https://github.com/jasonroelofs/rice) ⭐ 415 | 🐛 2 | 🌐 C++ | 📅 2026-11-25.
-* [tensorflow](https://github.com/somaticio/tensorflow.rb) ⭐ 827 | 🐛 15 | 🌐 Ruby | 📅 2022-01-10 - Ruby bindings for [TensorFlow](https://www.tensorflow.org/).
+* [tensorflow](https://github.com/somaticio/tensorflow.rb) ⭐ 826 | 🐛 15 | 🌐 Ruby | 📅 2022-01-10 - Ruby bindings for [TensorFlow](https://www.tensorflow.org/).
 * [tensor\_stream](https://github.com/jedld/tensor_stream) ⭐ 502 | 🐛 2 | 🌐 Ruby | 📅 2020-12-26 -
   Ground-up and standalone reimplementation of TensorFlow for Ruby.
 * [red-chainer](https://github.com/red-data-tools/red-chainer) ⭐ 103 | 🐛 5 | 🌐 Ruby | 📅 2022-01-05 - Deep learning framework for Ruby.
@@ -174,7 +174,7 @@ programming languages with appropriate bindings for Ruby.
 
 ### Bayesian methods
 
-* [nbayes](https://github.com/oasic/nbayes) ⭐ 155 | 🐛 3 | 🌐 Ruby | 📅 2024-02-12 -
+* [nbayes](https://github.com/oasic/nbayes) ⭐ 154 | 🐛 3 | 🌐 Ruby | 📅 2024-02-12 -
   Full-featured, Ruby implementation of Naive Bayes.
 * [naive\_bayes](https://github.com/reddavis/Naive-Bayes) ⭐ 49 | 🐛 6 | 🌐 Ruby | 📅 2012-01-29 -
   Simple Naive Bayes classifier.
@@ -183,7 +183,7 @@ programming languages with appropriate bindings for Ruby.
 
 ### Decision trees
 
-* [decisiontree](https://github.com/igrigorik/decisiontree) ⭐ 1,504 | 🐛 10 | 🌐 Ruby | 📅 2018-10-31 -
+* [decisiontree](https://github.com/igrigorik/decisiontree) ⭐ 1,503 | 🐛 10 | 🌐 Ruby | 📅 2018-10-31 -
   Decision Tree ID3 Algorithm in pure Ruby. <sup>\[[dep: GraphViz](#graphviz) |
   [post](https://www.igvita.com/2007/04/16/decision-tree-learning-in-ruby/)]</sup>.
 
@@ -239,15 +239,15 @@ programming languages with appropriate bindings for Ruby.
 * [ngt-ruby](https://github.com/ankane/ngt-ruby) ⭐ 54 | 🐛 0 | 🌐 Ruby | 📅 2026-04-02 -
   Ruby bindings for the [NGT](https://github.com/yahoojapan/NGT) ⭐ 1,376 | 🐛 28 | 🌐 C++ | 📅 2026-12-01 (Neighborhood Graph and Tree for Indexing High-dimensional data).
 * [annoy-rb](https://github.com/yoshoku/annoy.rb) ⭐ 37 | 🐛 2 | 🌐 C++ | 📅 2026-09-18 -
-  Ruby bindings for the [Annoy](https://github.com/spotify/annoy) ⭐ 14,342 | 🐛 101 | 🌐 C++ | 📅 2025-10-29 (Approximate Nearest Neighbors Oh Yeah).
+  Ruby bindings for the [Annoy](https://github.com/spotify/annoy) ⭐ 14,345 | 🐛 101 | 🌐 C++ | 📅 2025-10-29 (Approximate Nearest Neighbors Oh Yeah).
 * [milvus](https://github.com/andreibondarev/milvus) ⭐ 34 | 🐛 1 | 🌐 Ruby | 📅 2026-10-22 —
   Ruby client for Milvus Vector DB.
 * [hnswlib.rb](https://github.com/yoshoku/hnswlib.rb) ⭐ 15 | 🐛 3 | 🌐 C++ | 📅 2026-11-03 -
-  Ruby bindings for the [Hnswlib](https://github.com/nmslib/hnswlib) ⭐ 5,374 | 🐛 319 | 🌐 C++ | 📅 2026-09-15 that implements approximate nearest neighbor search with Hierarchical Navigable Small World graphs.
+  Ruby bindings for the [Hnswlib](https://github.com/nmslib/hnswlib) ⭐ 5,375 | 🐛 319 | 🌐 C++ | 📅 2026-09-15 that implements approximate nearest neighbor search with Hierarchical Navigable Small World graphs.
 
 ## Applications of machine learning
 
-* [phashion](https://github.com/westonplatter/phashion) ⭐ 713 | 🐛 30 | 🌐 Ruby | 📅 2025-10-23 -
+* [phashion](https://github.com/westonplatter/phashion) ⭐ 712 | 🐛 30 | 🌐 Ruby | 📅 2025-10-23 -
   Ruby wrapper around pHash, the perceptual hash library for detecting duplicate multimedia files. <sup>\[[ImageMagick](#imagemagick) | [libjpeg](#libjpeg)]</sup>
 
 ## Data structures
@@ -377,20 +377,20 @@ section on the [Data Science with Ruby][ds-with-ruby] list.
 ## Related Resources
 
 * <a name="xgboost"></a>
-  [XGBoost](https://github.com/dmlc/xgboost) ⭐ 29,040 | 🐛 455 | 🌐 C++ | 📅 2026-12-01
+  [XGBoost](https://github.com/dmlc/xgboost) ⭐ 29,051 | 🐛 459 | 🌐 C++ | 📅 2026-12-02
 * <a name="lightgbm"></a>
-  [LightGBM](https://github.com/microsoft/LightGBM) ⭐ 19,037 | 🐛 560 | 🌐 C++ | 📅 2026-11-30
+  [LightGBM](https://github.com/microsoft/LightGBM) ⭐ 19,044 | 🐛 555 | 🌐 C++ | 📅 2026-12-02
 * [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow) ⭐ 17,534 | 🐛 34 | 📅 2026-02-08 -
   Machine Learning with TensorFlow libraries.
-* [Awesome Ruby](https://github.com/markets/awesome-ruby#natural-language-processing) ⭐ 14,191 | 🐛 15 | 📅 2026-11-17 -
+* [Awesome Ruby](https://github.com/markets/awesome-ruby#natural-language-processing) ⭐ 14,193 | 🐛 14 | 📅 2026-11-17 -
   Among other awesome items a short list of NLP related projects.
-* [Awesome OCR](https://github.com/kba/awesome-ocr) ⭐ 3,128 | 🐛 81 | 📅 2024-07-06 -
+* [Awesome OCR](https://github.com/kba/awesome-ocr) ⭐ 3,129 | 🐛 81 | 📅 2024-07-06 -
   Multitude of OCR (Optical Character Recognition) resources.
 * [Speech and Natural Language Processing](https://github.com/edobashira/speech-language-processing) ⭐ 2,226 | 🐛 18 | 📅 2019-04-02 -
   General List of NLP related resources (mostly not for Ruby programmers).
-* [Kiba](https://github.com/thbar/kiba) ⭐ 1,776 | 🐛 0 | 🌐 Ruby | 📅 2026-01-10 -
+* [Kiba](https://github.com/thbar/kiba) ⭐ 1,774 | 🐛 0 | 🌐 Ruby | 📅 2026-01-10 -
   Lightweight [ETL](https://en.wikipedia.org/wiki/Extract,_transform,_load) (Extract, Transform, Load) pipeline.
-* [Ruby NLP](https://github.com/diasks2/ruby-nlp) ⭐ 1,284 | 🐛 2 | 📅 2023-03-05 -
+* [Ruby NLP](https://github.com/diasks2/ruby-nlp) ⭐ 1,283 | 🐛 2 | 📅 2023-03-05 -
   State-of-Art collection of Ruby libraries for NLP.
 * [iRuby](https://github.com/SciRuby/iruby) ⭐ 926 | 🐛 49 | 🌐 Ruby | 📅 2026-06-30 - IRuby kernel for Jupyter (formerly IPython).
 * [rb-gsl](https://github.com/SciRuby/rb-gsl) ⭐ 104 | 🐛 40 | 🌐 C | 📅 2024-06-03 -
@@ -460,4 +460,4 @@ work. If not, see <https://creativecommons.org/publicdomain/zero/1.0/>.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
